@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Задача 1
+    1) Создать массив с элементами 1,2,3. Вывести на экран каждый из элементов
+    2) Создать массив с произвольными элементами. Вывести на экран количество элемнтов в массиве
+    3) Создать массив с элементами 'a','b','c'. Запишите вместо первого элемента число 1, вместо второго 2, вместо третьего 3 -->
+
+    <script>
+    // 1)
+        const arr = [1, 2, 5, 7];
+        for (let index = 0; index < arr.length; index++) {
+            console.log(arr[index]);
+        }
+
+    // 2)
+        console.log('Длинна массива', arr.length);
+    // 3)
+        const arr1 = ['a', 'b', 'c'];
+        arr1[0] = 1;
+        arr1[1] = 2;
+        arr1[2] = 3;
+        console.log(arr1);
+    </script>
+</body>
+</html>
